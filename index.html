@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<!-- saved from url=(0253)file:///Users/sharon.zanadrais/Library/Application%20Support/Claude/local-agent-mode-sessions/5271c77e-45e4-4672-91f8-455070d350a0/2d871740-4481-4b8d-b240-c7f032520966/local_dd9acd72-6825-4b6b-9d22-f0e4729021c4/outputs/Painel_BlipGo_Claro_WebSummit.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de Painel — Blip Go + Claro Empresas | Web Summit RJ 2026</title>
+<link href="./index_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --blue-900: #001433;
+    --blue-800: #002766;
+    --blue-700: #003D99;
+    --blue-600: #0052CC;
+    --blue-500: #0065FF;
+    --blue-400: #2684FF;
+    --blue-300: #4C9AFF;
+    --blue-200: #B3D4FF;
+    --blue-100: #DEEBFF;
+    --white: #FFFFFF;
+    --white-80: rgba(255,255,255,0.80);
+    --white-50: rgba(255,255,255,0.50);
+    --white-20: rgba(255,255,255,0.20);
+    --white-10: rgba(255,255,255,0.10);
+    --white-06: rgba(255,255,255,0.06);
+    --white-04: rgba(255,255,255,0.04);
+    --claro-red: #E3001B;
+    --amber: #FFAB00;
+    --amber-bg: rgba(255,171,0,0.08);
+    --amber-border: rgba(255,171,0,0.25);
+    --surface: rgba(255,255,255,0.05);
+    --surface-hover: rgba(255,255,255,0.08);
+    --border: rgba(255,255,255,0.12);
+    --border-strong: rgba(255,255,255,0.20);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Lexend', system-ui, sans-serif;
+    background: var(--blue-900);
+    color: var(--white);
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* ─── HERO ─────────────────────────────────────── */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, var(--blue-800) 0%, var(--blue-900) 55%, #000C22 100%);
+    padding: 72px 60px 64px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -120px; left: 50%; transform: translateX(-50%);
+    width: 800px; height: 400px;
+    background: radial-gradient(ellipse at center, rgba(0,101,255,0.30) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; right: -80px;
+    width: 400px; height: 400px;
+    background: radial-gradient(ellipse at center, rgba(0,61,153,0.25) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 1; }
+
+  .logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+  .logo-pill {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--white-10);
+    border: 1px solid var(--border-strong);
+    padding: 10px 20px;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0.2px;
+    backdrop-filter: blur(8px);
+  }
+  .logo-pill .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .dot-blip { background: var(--blue-400); }
+  .dot-claro { background: var(--claro-red); }
+  .logo-sep {
+    color: var(--white-20);
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue-300);
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--blue-400);
+  }
+  .hero-sub {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--white-50);
+    margin-bottom: 40px;
+    letter-spacing: 0.2px;
+  }
+
+  .arc-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+    margin-top: 32px;
+  }
+  .arc-step {
+    display: flex; align-items: center; gap: 0;
+  }
+  .arc-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--white-50);
+    padding: 6px 16px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: all 0.2s;
+  }
+  .arc-label.last {
+    background: var(--blue-600);
+    border-color: var(--blue-500);
+    color: var(--white);
+  }
+  .arc-arrow {
+    color: var(--white-20);
+    font-size: 12px;
+    padding: 0 6px;
+  }
+
+  /* ─── NOTE ──────────────────────────────────────── */
+  .note-wrap { padding: 32px 60px 0; }
+  .note-box {
+    background: rgba(0,101,255,0.08);
+    border: 1px solid rgba(0,101,255,0.25);
+    border-left: 3px solid var(--blue-500);
+    padding: 16px 22px;
+    border-radius: 0 10px 10px 0;
+    color: var(--blue-200);
+    font-size: 13.5px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .note-box strong { font-weight: 700; color: var(--blue-300); }
+
+  /* ─── SECTIONS ──────────────────────────────────── */
+  .section { padding: 0 60px 48px; }
+  .section-header {
+    display: flex; align-items: center; gap: 14px;
+    padding-top: 48px;
+    margin-bottom: 24px;
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+  }
+  .section-header:first-child { margin-top: 0; }
+  .section-line {
+    width: 3px; height: 20px;
+    background: var(--blue-500);
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--white-50);
+  }
+
+  /* ─── PERFIS ────────────────────────────────────── */
+  .perfis-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .perfil-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .perfil-card:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+  .role-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .role-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+  .tag-blip .role-dot { background: var(--blue-400); }
+  .tag-blip { color: var(--blue-300); }
+  .tag-claro .role-dot { background: var(--claro-red); }
+  .tag-claro { color: #FF7A7A; }
+  .tag-mod .role-dot { background: var(--amber); }
+  .tag-mod { color: var(--amber); }
+  .perfil-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; color: var(--white); }
+  .perfil-card p { font-size: 13px; font-weight: 400; color: var(--white-50); line-height: 1.55; }
+
+  /* ─── BLOCOS ────────────────────────────────────── */
+  .bloco {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .bloco.open { border-color: var(--border-strong); }
+  .bloco-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 26px;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s;
+  }
+  .bloco-header:hover { background: var(--white-04); }
+
+  .bloco-num {
+    width: 40px; height: 40px;
+    border-radius: 12px;
+    background: var(--blue-700);
+    border: 1px solid var(--blue-600);
+    color: var(--white);
+    font-weight: 800;
+    font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Lexend', sans-serif;
+  }
+  .bloco-num.last-num {
+    background: linear-gradient(135deg, var(--blue-600), var(--blue-400));
+    border-color: var(--blue-400);
+  }
+
+  .bloco-header-text { flex: 1; }
+  .bloco-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: -0.2px;
+  }
+  .bloco-meta {
+    display: flex; gap: 16px;
+    margin-top: 4px;
+  }
+  .bloco-meta-item {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--white-50);
+    display: flex; align-items: center; gap: 5px;
+  }
+  .bloco-meta-item .badge {
+    background: var(--white-06);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue-300);
+    letter-spacing: 0.2px;
+  }
+  .bloco-meta-item .badge.objetivo {
+    color: var(--amber);
+    background: var(--amber-bg);
+    border-color: var(--amber-border);
+  }
+
+  .chevron {
+    color: var(--white-20);
+    font-size: 10px;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    width: 28px; height: 28px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .bloco.open .chevron { transform: rotate(180deg); color: var(--white-50); }
+
+  .bloco-body {
+    display: none;
+    padding: 0 26px 26px;
+    border-top: 1px solid var(--border);
+  }
+  .bloco.open .bloco-body { display: block; }
+
+  /* PERGUNTA */
+  .pergunta-box {
+    background: rgba(0,101,255,0.07);
+    border: 1px solid rgba(76,154,255,0.20);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 22px 0 18px;
+    font-size: 14.5px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--blue-200);
+    line-height: 1.65;
+  }
+  .pergunta-label {
+    font-style: normal;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue-400);
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .pergunta-label::before {
+    content: '';
+    display: block;
+    width: 14px; height: 1px;
+    background: var(--blue-500);
+  }
+
+  /* MSG CARDS */
+  .msg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+  .msg-card {
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .msg-card.blip {
+    background: rgba(0,82,204,0.12);
+    border: 1px solid rgba(38,132,255,0.22);
+  }
+  .msg-card.claro {
+    background: rgba(227,0,27,0.07);
+    border: 1px solid rgba(227,0,27,0.20);
+  }
+  .msg-card-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .msg-card.blip .msg-card-label { color: var(--blue-300); }
+  .msg-card.claro .msg-card-label { color: #FF7A7A; }
+  .msg-card-label-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .msg-card.blip .msg-card-label-dot { background: var(--blue-400); }
+  .msg-card.claro .msg-card-label-dot { background: var(--claro-red); }
+
+  .msg-card ul { list-style: none; padding: 0; }
+  .msg-card ul li {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--white-80);
+    margin-bottom: 9px;
+    padding-left: 14px;
+    position: relative;
+    line-height: 1.55;
+  }
+  .msg-card ul li:last-child { margin-bottom: 0; }
+  .msg-card ul li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 8px;
+    width: 5px; height: 5px;
+    border-radius: 50%;
+  }
+  .msg-card.blip ul li::before { background: var(--blue-500); }
+  .msg-card.claro ul li::before { background: var(--claro-red); }
+
+  /* DADO BOX */
+  .dado-box {
+    background: var(--white-06);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+  }
+  .dado-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .dado-label::before {
+    content: '';
+    display: block;
+    width: 14px; height: 1px;
+    background: var(--amber);
+    opacity: 0.6;
+  }
+  .dado-box ul { list-style: none; padding: 0; }
+  .dado-box ul li {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--white-50);
+    margin-bottom: 6px;
+    padding-left: 14px;
+    position: relative;
+    line-height: 1.5;
+  }
+  .dado-box ul li:last-child { margin-bottom: 0; }
+  .dado-box ul li::before {
+    content: '';
+    position: absolute;
+    left: 2px; top: 8px;
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--amber);
+    opacity: 0.5;
+  }
+
+  /* ALERTA */
+  .alerta-box {
+    background: var(--amber-bg);
+    border: 1px solid var(--amber-border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255,171,0,0.85);
+    line-height: 1.55;
+    margin-bottom: 4px;
+  }
+  .alerta-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 7px;
+  }
+
+  /* DEMO */
+  .demo-box {
+    background: rgba(0,52,153,0.25);
+    border: 1px solid rgba(76,154,255,0.18);
+    border-left: 3px solid var(--blue-500);
+    border-radius: 0 12px 12px 0;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    font-size: 13.5px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--blue-200);
+    line-height: 1.65;
+  }
+  .demo-label {
+    font-style: normal;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--blue-400);
+    margin-bottom: 10px;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .demo-label::before {
+    content: '';
+    display: block;
+    width: 14px; height: 1px;
+    background: var(--blue-500);
+  }
+
+  /* ─── EVITAR TABLE ───────────────────────────────── */
+  .evitar-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .evitar-table thead tr {
+    background: var(--white-06);
+  }
+  .evitar-table th {
+    text-align: left;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--white-50);
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  .evitar-table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background 0.15s;
+  }
+  .evitar-table tbody tr:last-child { border-bottom: none; }
+  .evitar-table tbody tr:hover { background: var(--white-04); }
+  .evitar-table td {
+    padding: 14px 20px;
+    font-size: 13px;
+    font-weight: 400;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .evitar-table td:first-child {
+    color: #FF8080;
+    font-style: italic;
+    font-weight: 500;
+    width: 42%;
+  }
+  .evitar-table td:last-child { color: var(--white-50); }
+
+  /* ─── FOOTER ─────────────────────────────────────── */
+  footer {
+    text-align: center;
+    padding: 40px 60px;
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+  }
+  .footer-logos {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    margin-bottom: 14px;
+  }
+  .footer-logo-item {
+    font-size: 13px; font-weight: 700;
+    color: var(--white-50);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .footer-logo-item .dot { width: 6px; height: 6px; border-radius: 50%; }
+  .footer-sep { color: var(--border); font-size: 16px; }
+  footer p {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--white-20);
+    line-height: 1.7;
+  }
+
+  /* ─── RESPONSIVE ─────────────────────────────────── */
+  @media (max-width: 800px) {
+    .hero { padding: 48px 24px 40px; }
+    .hero h1 { font-size: 30px; }
+    .note-wrap, .section { padding-left: 24px; padding-right: 24px; }
+    .perfis-grid, .msg-grid { grid-template-columns: 1fr; }
+    .bloco-header { padding: 18px 20px; }
+    .bloco-body { padding: 0 20px 20px; }
+    footer { padding: 32px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="logos">
+      <div class="logo-pill"><span class="dot dot-blip"></span>blip go!</div>
+      <div class="logo-sep">×</div>
+      <div class="logo-pill"><span class="dot dot-claro"></span>Claro Empresas</div>
+    </div>
+    <div class="hero-eyebrow">Web Summit Rio · Junho 2026</div>
+    <h1>Guia de Painel<br><em>Lançamento Oficial</em></h1>
+    <div class="hero-sub">30 minutos · Conversa entre dois executivos · Uso interno</div>
+    <div class="arc-flow">
+      <div class="arc-step"><span class="arc-label">Problema</span><span class="arc-arrow">›</span></div>
+      <div class="arc-step"><span class="arc-label">Credibilidade</span><span class="arc-arrow">›</span></div>
+      <div class="arc-step"><span class="arc-label">Produto</span><span class="arc-arrow">›</span></div>
+      <div class="arc-step"><span class="arc-label">Futuro</span><span class="arc-arrow">›</span></div>
+      <div class="arc-step"><span class="arc-label last">Ação</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- NOTE -->
+<div class="note-wrap">
+  <div class="note-box">
+    <strong>Nota de uso:</strong> Este é um guia de briefing — não um roteiro com falas decoradas. Cada bloco traz a pergunta do moderador, as mensagens-chave por executivo, os dados de apoio e alertas de comunicação. O objetivo é que a conversa soe natural, com os executivos falando a partir de convicção.
+  </div>
+</div>
+
+<!-- PERFIS -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line"></div>
+    <div class="section-title">Perfis no palco</div>
+  </div>
+  <div class="perfis-grid">
+    <div class="perfil-card">
+      <div class="role-tag tag-blip"><span class="role-dot"></span>Blip</div>
+      <h3>Executivo Blip</h3>
+      <p>Visionário de tecnologia e mercado. Traz o "por quê agora" e o dado que surpreende.</p>
+    </div>
+    <div class="perfil-card">
+      <div class="role-tag tag-claro"><span class="role-dot"></span>Claro Empresas</div>
+      <h3>CEO Claro Empresas</h3>
+      <p>Liderança de mercado e capilaridade. Traz o "por quê a Claro" e o impacto real para o empreendedor brasileiro.</p>
+    </div>
+    <div class="perfil-card">
+      <div class="role-tag tag-mod"><span class="role-dot"></span>Moderador</div>
+      <h3>Moderador</h3>
+      <p>Condutor da narrativa. Faz perguntas curtas, provoca tensão saudável entre os pontos de vista.</p>
+    </div>
+  </div>
+</div>
+
+<!-- BLOCOS -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line"></div>
+    <div class="section-title">Estrutura do painel — 5 blocos</div>
+  </div>
+
+  <!-- BLOCO 1 -->
+  <div class="bloco open">
+    <div class="bloco-header" onclick="toggle(this)">
+      <div class="bloco-num">1</div>
+      <div class="bloco-header-text">
+        <div class="bloco-title">Abertura e provocação</div>
+        <div class="bloco-meta">
+          <div class="bloco-meta-item"><span class="badge">0 – 4 min</span></div>
+          <div class="bloco-meta-item"><span class="badge objetivo">Identificação</span></div>
+        </div>
+      </div>
+      <div class="chevron">▾</div>
+    </div>
+    <div class="bloco-body">
+      <div class="pergunta-box">
+        <div class="pergunta-label">Pergunta do moderador</div>
+        "Vamos começar com uma provocação. O Brasil tem mais de 20 milhões de pequenos negócios. A maioria usa WhatsApp para vender. Mas a maioria ainda usa do mesmo jeito que usava há 10 anos. O que está errado nessa história?"
+      </div>
+      <div class="msg-grid">
+        <div class="msg-card blip">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>Executivo Blip</div>
+          <ul>
+            <li>O WhatsApp virou o balcão do empreendedor. Mas balcão sem sistema é caos.</li>
+            <li>PMEs estão perdendo vendas não por falta de produto — por falta de gestão do relacionamento.</li>
+            <li>A informalidade tem um custo invisível: lead não respondido, carrinho abandonado, cliente que foi embora sem avisar.</li>
+          </ul>
+        </div>
+        <div class="msg-card claro">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>CEO Claro Empresas</div>
+          <ul>
+            <li>A Claro conversa com milhões de pequenas empresas todos os dias. Sabemos o que elas precisam.</li>
+            <li>O que ouvimos: "quero tecnologia, mas não posso perder tempo aprendendo."</li>
+            <li>Foi isso que nos fez olhar para o Blip Go com seriedade — funciona desde o dia 1.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="dado-box">
+        <div class="dado-label">Dado de ancoragem</div>
+        <ul>
+          <li>20M+ de PMEs no Brasil usando WhatsApp como principal canal comercial</li>
+          <li>Problemas documentados: ineficiência operacional, risco de bloqueio de número, vazamento de receita por demora no atendimento</li>
+        </ul>
+      </div>
+      <div class="alerta-box">
+        <div class="alerta-label">⚠ Alerta de comunicação</div>
+        Evitar linguagem técnica aqui. A abertura deve soar como "esse problema é seu também." A plateia do WebSummit inclui empreendedores reais.
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCO 2 -->
+  <div class="bloco">
+    <div class="bloco-header" onclick="toggle(this)">
+      <div class="bloco-num">2</div>
+      <div class="bloco-header-text">
+        <div class="bloco-title">Quem são Blip e Claro Empresas</div>
+        <div class="bloco-meta">
+          <div class="bloco-meta-item"><span class="badge">4 – 9 min</span></div>
+          <div class="bloco-meta-item"><span class="badge objetivo">Credibilidade</span></div>
+        </div>
+      </div>
+      <div class="chevron">▾</div>
+    </div>
+    <div class="bloco-body">
+      <div class="pergunta-box">
+        <div class="pergunta-label">Pergunta do moderador</div>
+        "Antes de falar da solução, quero entender cada um de vocês melhor. Blip e Claro são empresas muito diferentes em tamanho e cultura. O que fez essa parceria fazer sentido?"
+      </div>
+      <div class="msg-grid">
+        <div class="msg-card blip">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>Executivo Blip</div>
+          <ul>
+            <li>Blip não é uma startup de chatbot. Somos a maior plataforma de conversas inteligentes da América Latina.</li>
+            <li>+4.000 clientes em 32 países. +365.000 bots criados. Parceiro oficial da Meta para WhatsApp API.</li>
+            <li>A Claro usa Blip desde 2019. Não viemos vender para a Claro: viemos escalar o que já provamos juntos.</li>
+          </ul>
+        </div>
+        <div class="msg-card claro">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>CEO Claro Empresas</div>
+          <ul>
+            <li>A Claro Empresas é a parceira digital de quem empreende no Brasil — não apenas conectividade.</li>
+            <li>Quando a Blip chegou com o Blip Go, a pergunta não foi "isso funciona?" — já sabíamos. Foi "como chegamos rápido na mão de quem precisa?"</li>
+            <li>A resposta: nossa capilaridade — canal de venda, faturamento integrado, base PME ativa.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="dado-box">
+        <div class="dado-label">Dado de ancoragem</div>
+        <ul>
+          <li>Blip: investida por Warburg Pincus, SoftBank e Microsoft. ISO 27001, GDPR, SOC II.</li>
+          <li>Parceria Claro+Blip desde 2019: operação consolidada no atendimento ao cliente via WhatsApp e RCS</li>
+        </ul>
+      </div>
+      <div class="alerta-box">
+        <div class="alerta-label">⚠ Alerta de comunicação</div>
+        Este bloco tende a virar "apresentação corporativa". O moderador deve redirecionar se isso acontecer. Credibilidade com leveza — não pitch institucional.
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCO 3 -->
+  <div class="bloco">
+    <div class="bloco-header" onclick="toggle(this)">
+      <div class="bloco-num">3</div>
+      <div class="bloco-header-text">
+        <div class="bloco-title">O que é o Blip Go e por que agora</div>
+        <div class="bloco-meta">
+          <div class="bloco-meta-item"><span class="badge">9 – 16 min</span></div>
+          <div class="bloco-meta-item"><span class="badge objetivo">Curiosidade + Desejo</span></div>
+        </div>
+      </div>
+      <div class="chevron">▾</div>
+    </div>
+    <div class="bloco-body">
+      <div class="pergunta-box">
+        <div class="pergunta-label">Pergunta do moderador</div>
+        "Então me explica: o que é o Blip Go na prática? Se eu sou dono de uma loja de roupas, o que muda na minha vida?"
+      </div>
+      <div class="msg-grid">
+        <div class="msg-card blip">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>Executivo Blip</div>
+          <ul>
+            <li>Blip Go é o sistema operacional de vendas para PMEs via WhatsApp. Plug and play.</li>
+            <li>Você não abandona o WhatsApp Business — a gente entra dentro dele.</li>
+            <li>Em menos de um dia: número verificado, IA respondendo 24h, CRM Kanban, campanha de disparo.</li>
+            <li>Modelo híbrido: IA filtra e qualifica. Humano fecha onde importa.</li>
+          </ul>
+        </div>
+        <div class="msg-card claro">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>CEO Claro Empresas</div>
+          <ul>
+            <li>Para a Claro, o Blip Go resolve algo que nossa base de PMEs pedia há anos: tecnologia no tamanho certo.</li>
+            <li>Planos a partir de R$179,90/mês — menos do que um funcionário por hora. Dentro da fatura Claro.</li>
+            <li>Sem contrato separado, sem TI, sem semanas de treinamento.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="demo-box">
+        <div class="demo-label">Demonstração verbal sugerida — Executivo Blip</div>
+        "Imagina que você tem uma loja de moda feminina. São 11h de segunda. Você está em reunião com fornecedor. Seu WhatsApp recebe 14 mensagens. Com o Blip Go, a IA responde, qualifica quem está pronto para comprar, marca os leads quentes no CRM e coloca em fila para você ligar. Quando você sai da reunião às 12h, você tem uma lista pronta. Isso é venda sem parar."
+      </div>
+      <div class="dado-box">
+        <div class="dado-label">Dado de ancoragem</div>
+        <ul>
+          <li>+20M de PMEs no Brasil sem solução profissional de gestão de conversas</li>
+          <li>Benchmark WhatsApp Business API: taxa de abertura de mensagens acima de 90%</li>
+        </ul>
+      </div>
+      <div class="alerta-box">
+        <div class="alerta-label">⚠ Alerta de comunicação</div>
+        Maior risco de "virar demo técnica". Manter linguagem de benefício, não de feature. A emoção-alvo é desejo — a plateia deve sair querendo testar.
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCO 4 -->
+  <div class="bloco">
+    <div class="bloco-header" onclick="toggle(this)">
+      <div class="bloco-num">4</div>
+      <div class="bloco-header-text">
+        <div class="bloco-title">Visão de futuro</div>
+        <div class="bloco-meta">
+          <div class="bloco-meta-item"><span class="badge">16 – 24 min</span></div>
+          <div class="bloco-meta-item"><span class="badge objetivo">Ambição</span></div>
+        </div>
+      </div>
+      <div class="chevron">▾</div>
+    </div>
+    <div class="bloco-body">
+      <div class="pergunta-box">
+        <div class="pergunta-label">Pergunta do moderador</div>
+        "Onde vocês querem estar daqui a 3 anos? E o que pode dar errado?"
+      </div>
+      <div class="msg-grid">
+        <div class="msg-card blip">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>Executivo Blip</div>
+          <ul>
+            <li>A visão é ser o sistema nervoso do relacionamento com cliente para qualquer negócio que cresce via conversa.</li>
+            <li>Roadmap: organização operacional → qualificação com IA → agendamento autônomo → Agente IA Consultivo.</li>
+            <li>O que pode dar errado? Execução. Não a tecnologia — a adoção. Por isso onboarding guiado e suporte com IA são prioridade.</li>
+          </ul>
+        </div>
+        <div class="msg-card claro">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>CEO Claro Empresas</div>
+          <ul>
+            <li>Para a Claro, o Blip Go é o primeiro passo de uma plataforma B2B mais ampla — replicável para outros produtos do hub.</li>
+            <li>O risco real é cultural. PME brasileira ainda subestima o que tecnologia pode fazer. Nossa missão: mostrar que não precisa ser difícil.</li>
+            <li>O potencial é imenso: 20M negócios. A trajetória importa mais do que o número de hoje.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="dado-box">
+        <div class="dado-label">Dado de ancoragem</div>
+        <ul>
+          <li>Roadmap: Q2/26 = Qualificação e Vendas Assistidas | Q3/26 = Agendamento autônomo</li>
+          <li>Visão 2026: transformar canal de conversa em motor de receita e eficiência para PMEs</li>
+          <li>Ondas futuras: WebChat no portal Claro + Agente IA Consultivo para outros produtos B2B</li>
+        </ul>
+      </div>
+      <div class="alerta-box">
+        <div class="alerta-label">⚠ Alerta de comunicação</div>
+        "O que pode dar errado" é uma armadilha. Evitar defensividade. Responder com honestidade e mostrar que os riscos já têm plano — isso gera mais credibilidade do que negar dificuldades.
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCO 5 -->
+  <div class="bloco">
+    <div class="bloco-header" onclick="toggle(this)">
+      <div class="bloco-num last-num">5</div>
+      <div class="bloco-header-text">
+        <div class="bloco-title">Fechamento e call to action</div>
+        <div class="bloco-meta">
+          <div class="bloco-meta-item"><span class="badge">24 – 30 min</span></div>
+          <div class="bloco-meta-item"><span class="badge objetivo">Ação</span></div>
+        </div>
+      </div>
+      <div class="chevron">▾</div>
+    </div>
+    <div class="bloco-body">
+      <div class="pergunta-box">
+        <div class="pergunta-label">Pergunta do moderador</div>
+        "Para encerrar: uma mensagem para quem está aqui na plateia — seja empreendedor, investidor ou parceiro. O que vocês querem que essa pessoa faça ao sair daqui?"
+      </div>
+      <div class="msg-grid">
+        <div class="msg-card blip">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>Executivo Blip</div>
+          <ul>
+            <li>Para o empreendedor: seu WhatsApp pode ser sua melhor força de vendas. Você não precisa de mais funcionários — precisa de inteligência no canal que já usa. Acesse blip.ai/blip-go.</li>
+            <li>Para o mercado: o Brasil está construindo tecnologia conversacional de classe mundial. Isso não é mais projeto piloto.</li>
+          </ul>
+        </div>
+        <div class="msg-card claro">
+          <div class="msg-card-label"><span class="msg-card-label-dot"></span>CEO Claro Empresas</div>
+          <ul>
+            <li>Para quem empreende: a Claro está do seu lado não só como operadora, mas como parceira de crescimento. Blip Go está disponível agora, dentro da sua conta Claro.</li>
+            <li>Para o ecossistema: quando grandes empresas e scale-ups trabalham juntos pelo mesmo cliente, o mercado inteiro avança.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="demo-box">
+        <div class="demo-label">Frase de encerramento conjunta — combinar previamente</div>
+        "A nova era da comunicação nas PMEs começa aqui. E começa hoje."
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EVITAR -->
+<div class="section">
+  <div class="section-header">
+    <div class="section-line" style="background: #FF8080;"></div>
+    <div class="section-title">Mensagens que NÃO devem aparecer no painel</div>
+  </div>
+  <table class="evitar-table">
+    <thead>
+      <tr>
+        <th>Evitar dizer</th>
+        <th>Por quê</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>"Ainda estamos em fase de testes"</td><td>Contradiz a narrativa de lançamento oficial</td></tr>
+      <tr><td>Mencionar pendências legais ou contratuais</td><td>Informação interna — não pertence ao palco</td></tr>
+      <tr><td>Comparar com concorrentes pelo nome</td><td>Desnecessário e arriscado</td></tr>
+      <tr><td>"Chatbot" como descrição do produto</td><td>Reduz o posicionamento. Usar "Agente com IA" ou "atendente inteligente"</td></tr>
+      <tr><td>Números arredondados sem fonte</td><td>Pode gerar questionamento de imprensa</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<footer>
+  <div class="footer-logos">
+    <div class="footer-logo-item"><span class="dot" style="background:var(--blue-400)"></span>blip go!</div>
+    <div class="footer-sep">×</div>
+    <div class="footer-logo-item"><span class="dot" style="background:var(--claro-red)"></span>Claro Empresas</div>
+  </div>
+  <p>Documento preparado com base no Resumo Executivo Blip Go + Claro Empresas (versão maio/26)<br>Para uso interno da equipe de comunicação e liderança executiva.</p>
+</footer>
+
+<script>
+  function toggle(header) {
+    const bloco = header.parentElement;
+    bloco.classList.toggle('open');
+  }
+</script>
+
+
+
+</body></html>
